@@ -60,4 +60,4 @@ Understanding Moon Antardasha in Vedic Astrology can help readers explore how th
 
 Note: Vedic astrology is a traditional belief system, and its interpretations are not scientifically established predictions.
 
-Additional Informationhttps://zealer.co.in/
+Additional Informationhttps: https://zealer.co.in/
